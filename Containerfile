@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi10/python-312-minimal@sha256:b2ef6a758138574ee49e93ad9684da60fa88ef843541e31981099e607f7d1db1
+FROM registry.access.redhat.com/ubi10/python-312-minimal@sha256:0900cb4dc199f437b061a11adcf34c242186ace4b651f2625a5c0c7ac10015d6
 
 WORKDIR /
 # OpenShift preflight check requires licensing files under /licenses
